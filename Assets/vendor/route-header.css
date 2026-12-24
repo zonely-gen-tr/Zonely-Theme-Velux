@@ -1,0 +1,1300 @@
+html.velux-theme.velux-route-inner body #zonely-hero-header,
+html.velux-theme.velux-route-inner body #zonely-hero-header .hero-inner {
+    height: 158px !important;
+    min-height: 158px !important;
+    max-height: 158px !important;
+    padding-top: 0 !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    /* The normal navbar must inherit the viewport-wide header, not --velux-wrap. */
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding-inline: 0 !important;
+    box-sizing: border-box !important;
+}
+html.velux-theme.velux-route-inner body #zonely-hero-header::before,
+html.velux-theme.velux-route-inner body #zonely-hero-header::after,
+html.velux-theme.velux-route-inner body #zonely-hero-header .velux-header-stage,
+html.velux-theme.velux-route-inner body #zonely-hero-header .hero-info,
+html.velux-theme.velux-route-inner body #zonely-hero-header .hero-logo-floating {
+    display: none !important;
+}
+html.velux-theme.velux-route-inner body #zonely-hero-header .velux-header-play {
+    position: absolute !important;
+    top: 70px !important;
+    bottom: auto !important;
+    left: 50% !important;
+    width: 480px !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 0 24px !important;
+    color: #fff !important;
+    background: var(--velux-hero) !important;
+    clip-path: polygon(0 0,100% 0,92% 100%,8% 100%);
+    font-size: 32px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateX(-50%) !important;
+}
+html.velux-theme.velux-route-inner body #zonely_content#zonely_content {
+    --zn-page-space-top: 16px !important;
+    padding-top: 16px !important;
+}
+html.velux-theme.velux-route-inner:has([data-zonely-auth]) body #zonely_content#zonely_content {
+    --zn-page-space-top: 0px !important;
+    padding-top: 0 !important;
+}
+html.velux-theme.velux-route-inner body #zonely_content .velux-shop-2026 {
+    padding-top: 0 !important;
+}
+@media (max-width: 820px) {
+    html.velux-theme.velux-route-inner body #zonely-hero-header,
+    html.velux-theme.velux-route-inner body #zonely-hero-header .hero-inner {
+        height: 136px !important;
+        min-height: 136px !important;
+        max-height: 136px !important;
+    }
+    html.velux-theme.velux-route-inner body #zonely-hero-header .velux-header-play {
+        width: min(260px, 74vw) !important;
+        height: 50px !important;
+        min-height: 50px !important;
+        font-size: 1.35rem !important;
+    }
+}
+
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category > .cat-title,
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category:hover > .cat-title {
+    left: 18px !important;
+    right: 18px !important;
+    bottom: 18px !important;
+    width: auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    color: #fff !important;
+    background: var(--zonely-system-color, var(--primary-400, var(--velux-accent))) !important;
+    border-color: transparent !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    text-align: center !important;
+}
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card {
+    border: 0 !important;
+    border-radius: 20px !important;
+    color: var(--velux-text) !important;
+    background: var(--velux-surface) !important;
+    box-shadow: 0 8px 24px rgba(0,0,0,.05) !important;
+    margin: 0 0 22px !important;
+}
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card > .card-body {
+    display: grid !important;
+    grid-template-columns: minmax(200px, 1fr) minmax(220px, 1.25fr) minmax(240px, .9fr) !important;
+    grid-template-areas: none !important;
+    align-items: center !important;
+    gap: 28px;
+    padding: 24px 28px !important;
+}
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card > .card-body > * {
+    grid-area: auto !important;
+    min-width: 0;
+}
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card .card-body > .d-flex {
+    margin: 0 !important;
+}
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card .velux-funding-title {
+    font-size: 18px !important;
+    color: var(--velux-text) !important;
+    margin-bottom: 6px !important;
+}
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card .text-muted {
+    color: var(--velux-muted) !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+}
+.velux-funding-label { display:flex; justify-content:space-between; margin-bottom:12px; font-size:13px; color:var(--velux-muted); }
+.velux-funding-label strong { color:var(--velux-accent); }
+.velux-funding-track { height:10px; border-radius:10px; overflow:hidden; background:var(--velux-surface-soft); }
+.velux-funding-track > span { display:block; height:100%; width:clamp(0%,var(--goal-progress,0%),100%); border-radius:inherit; background:var(--velux-accent); }
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card .velux-funding-values {
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 20px !important;
+    margin: 0 !important;
+    padding: 16px 20px !important;
+    border: 0 !important;
+    border-radius: 14px !important;
+    background: var(--velux-surface-soft) !important;
+}
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card .velux-funding-values span { display:block; margin-bottom:5px; color:var(--velux-muted) !important; font-size:12px !important; }
+html.velux-theme body #zonely_content#zonely_content .velux-funding-card .velux-funding-values strong { color:var(--velux-text) !important; font-size:16px !important; }
+@media (max-width: 1000px) {
+    html.velux-theme body #zonely_content#zonely_content .velux-funding-card > .card-body {
+        grid-template-columns: 1fr !important;
+        gap: 20px;
+        padding: 22px !important;
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    html.velux-theme body #zonely-hero-header,
+    html.velux-theme body #zonely-hero-header .hero-inner {
+        transition: height .38s ease, min-height .38s ease, max-height .38s ease !important;
+    }
+    html.velux-theme.velux-route-inner body #zonely-hero-header .hero-nav {
+        animation: velux-compact-nav-in .32s ease both;
+    }
+    html.velux-theme.velux-route-inner body #zonely-hero-header .velux-header-play {
+        animation: velux-compact-play-in .38s ease both;
+    }
+}
+@keyframes velux-compact-nav-in {
+    from { opacity: .5; translate: 0 -12px; }
+    to { opacity: 1; translate: 0 0; }
+}
+@keyframes velux-compact-play-in {
+    from { opacity: 0; translate: 0 -10px; }
+    to { opacity: 1; translate: 0 0; }
+}
+
+html.velux-theme.velux-route-home:root body :is(#zonely_content .velux-home[data-zonely-home-main], #zonely_content.velux-home[data-zonely-home-main]) {
+  --velux-home-display-size: clamp(44px, 4.35vw, 64px);
+  --velux-home-title-size: clamp(21px, 1.55vw, 26px);
+  --velux-home-body-size: clamp(14px, .9vw, 15px);
+}
+
+html.velux-theme.velux-route-home:root body :is(#zonely_content .velux-home[data-zonely-home-main], #zonely_content.velux-home[data-zonely-home-main]) .brand {
+  max-width: 100% !important;
+  margin-bottom: clamp(32px, 3.2vw, 48px) !important;
+  font-size: var(--velux-home-display-size) !important;
+  font-weight: 700 !important;
+  line-height: 1.04 !important;
+  letter-spacing: .10em !important;
+}
+
+html.velux-theme.velux-route-home:root body :is(#zonely_content .velux-home[data-zonely-home-main], #zonely_content.velux-home[data-zonely-home-main]) .announcement-title {
+  font-size: var(--velux-home-title-size) !important;
+  line-height: 1.24 !important;
+  letter-spacing: -.02em !important;
+}
+
+html.velux-theme.velux-route-home:root body :is(#zonely_content .velux-home[data-zonely-home-main], #zonely_content.velux-home[data-zonely-home-main]) .announcement-text {
+  font-size: var(--velux-home-body-size) !important;
+  line-height: 1.65 !important;
+}
+
+html.velux-theme.velux-route-home:root body :is(#zonely_content .velux-home[data-zonely-home-main], #zonely_content.velux-home[data-zonely-home-main]) .rank-card .rank-title .card-title {
+  font-size: 16px !important;
+  line-height: 1.35 !important;
+}
+
+@media (max-width: 820px) {
+  html.velux-theme.velux-route-home:root body :is(#zonely_content .velux-home[data-zonely-home-main], #zonely_content.velux-home[data-zonely-home-main]) {
+    --velux-home-display-size: clamp(34px, 9.5vw, 44px);
+    --velux-home-title-size: 20px;
+    --velux-home-body-size: 14px;
+  }
+
+  html.velux-theme.velux-route-home:root body :is(#zonely_content .velux-home[data-zonely-home-main], #zonely_content.velux-home[data-zonely-home-main]) .brand {
+    margin-bottom: 26px !important;
+    letter-spacing: .065em !important;
+    overflow-wrap: anywhere;
+  }
+}
+
+@layer velux-ui {
+
+html.velux-theme body {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+    -webkit-text-size-adjust: 100% !important;
+}
+
+html.velux-theme body #zonely_content {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+}
+
+html.velux-theme body .hero-nav .zn-nav-link {
+    font-size: 14px !important;
+}
+html.velux-theme body .hero-nav .nav-profile .profile-name,
+html.velux-theme body .hero-nav .popover-dynamic .menu-title,
+html.velux-theme body .hero-nav .popover-list .popover-item strong {
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+}
+html.velux-theme body .hero-nav .popover-dynamic .text-muted,
+html.velux-theme body .hero-nav .popover-list .popover-item small,
+html.velux-theme body .hero-nav .popover-head span {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body .mega-menu-title strong,
+html.velux-theme body .mega-link strong,
+html.velux-theme body .popover-head strong,
+html.velux-theme body .popover-item strong,
+html.velux-theme body .profile-permissions .fw-bolder,
+html.velux-theme body .popover-title {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+}
+html.velux-theme body .mega-link small,
+html.velux-theme body .mega-menu-title small,
+html.velux-theme body .popover-item small,
+html.velux-theme body .popover-dynamic,
+html.velux-theme body .popover-footer-link,
+html.velux-theme body .product-search-results:empty::after {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body .zn-global-discount,
+html.velux-theme body .header-status .status-label,
+html.velux-theme body .header-status .status-sub {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+}
+
+html.velux-theme body .zn-sidebar .side-head h3 {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+}
+html.velux-theme body .zn-sidebar .side-row-main strong,
+html.velux-theme body .zn-sidebar .side-row-value {
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body .zn-sidebar .side-row-main small,
+html.velux-theme body .zn-sidebar .side-row time,
+html.velux-theme body .zn-sidebar .side-empty {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body .zn-sidebar .zn-sidebar-table :is(th, td) {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body .zn-sidebar .zn-sidebar-table :is(.zn-table-user, .zn-table-category, .zn-table-detail) {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body .announcement-title {
+    font-size: clamp(20px, 1.5vw, 25px) !important;
+    line-height: 1.35 !important;
+}
+html.velux-theme body .announcement-text,
+html.velux-theme body .zn-slide-text {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+}
+html.velux-theme body .announcement-date,
+html.velux-theme body .announcement-views,
+html.velux-theme body .announcement-badge {
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body .zn-footer {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+}
+html.velux-theme body .zn-footer .footer-title {
+    font-size: 17px !important;
+}
+html.velux-theme body .zn-footer .footer-link,
+html.velux-theme body .zn-footer .footer-copy,
+html.velux-theme body .zn-footer .footer-pill {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body #zonely_content :is(.small, small, .text-xs, .fs-7, .fs-8),
+html.velux-theme body #zonely_content .menu-title,
+html.velux-theme body #zonely_content .form-text,
+html.velux-theme body #zonely_content .form-label,
+html.velux-theme body #zonely_content .form-check-label {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content :is(.btn, .nav-link, .page-link, .dropdown-item, .menu-link):not(.btn-icon) {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+}
+html.velux-theme body #zonely_content :is(.form-control, .form-select, select, textarea):not([type="hidden"]) {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content :is(.table, .table-responsive, .card-body) {
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+}
+html.velux-theme body #zonely_content :is(.table, .table-responsive) :is(th, td) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .dataTables_wrapper.zn-dt table.dataTable.zn-dt-table :is(thead th, tbody td) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content :is(.badge, .badge-lg):not(.symbol-badge) {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body #zonely_content .zn-profile-aside .menu-link,
+html.velux-theme body #zonely_content #profileMainTabs .nav-link {
+    font-size: 14px !important;
+}
+html.velux-theme body #zonely_content .zl-shop-v2 .zl-shop-product .text-center > a,
+html.velux-theme body #zonely_content .zl-shop-product .text-center > a,
+html.velux-theme body #zonely_content .zl-shop-product .zonely-shop-card-action {
+    font-size: 15px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body #zonely_content .zl-shop-product .text-center > .fs-6,
+html.velux-theme body #zonely_content .zl-shop-product .zonely-shop-quantity-stock,
+html.velux-theme body #zonely_content .zl-shop-product__meta {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-auth-layout :is(.zn-auth-subtitle, .zn-auth-subtitle p, .form-label, .zn-auth-links a, .login-links a) {
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+}
+html.velux-theme body #zonely_content .zn-auth-layout :is(#loginButton, #registerButton, #sendEmails, #recoverButton, button[type="submit"], .social-btn) {
+    font-size: 15px !important;
+}
+html.velux-theme body #zonely_content .zn-auth-layout :is(.zn-auth-powered, .login-powered) {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body :is(.modal, .offcanvas, .swal2-container) :is(.modal-body, .offcanvas-body, .swal2-html-container) {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+}
+html.velux-theme body .select2-container :is(.select2-selection__rendered, .select2-results__option, .select2-search__field) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body .select2-container .select2-selection--single .select2-selection__rendered {
+    line-height: 44px !important;
+}
+
+@media (max-width: 767.98px) {
+    html.velux-theme body #zonely_content {
+        font-size: 15px !important;
+    }
+}
+
+html.velux-theme body, html.velux-theme body *, html.velux-theme body *::before, html.velux-theme body *::after {
+  border-color: transparent !important;
+  border-image: none !important;
+}
+html.velux-theme body :is(a,button,input,select,textarea,[tabindex]):focus-visible {
+  outline: 2px solid var(--velux-accent, #82fbc9) !important;
+  outline-offset: 3px !important;
+}
+html.velux-theme body .announcement-text { font-size:16px !important; line-height:1.65 !important; }
+html.velux-theme body .announcement-title { font-size:clamp(20px,1.5vw,25px) !important; line-height:1.35 !important; }
+html.velux-theme body .zl-shop-page-shell :is(.cat-title,.zl-shop-card-title,.zonely-shop-variant-title) {font-size:15px !important;line-height:1.45 !important;}
+html.velux-theme body .zl-shop-page-shell .zl-shop-category > .cat-img-wrap {
+  position: absolute !important; inset: 0 0 70px !important;
+  width:100% !important; height:calc(100% - 70px) !important;
+  padding:14px !important; box-sizing:border-box !important;
+}
+html.velux-theme body .zl-shop-page-shell .zl-shop-category > .cat-img-wrap > img.cat-img:not(.zl-shop-media-backdrop) {
+  position:static !important; width:100% !important; height:100% !important;
+  min-width:0 !important; min-height:0 !important; max-width:100% !important; max-height:100% !important;
+  object-fit:contain !important; object-position:center !important; transform:none !important;
+}
+html.velux-theme body .zl-shop-page-shell :is(.overlay-wrapper,.zl-shop-variant-media) img:not(.zl-shop-media-backdrop):not(.zl-shop-variant-backdrop):not(.auto-blur-glow) {
+  object-fit:contain !important; max-width:100% !important; max-height:100% !important; transform:none !important;
+}
+html.velux-theme:is([data-theme="dark"],[data-bs-theme="dark"],.dark-theme) body .zl-shop-page-shell :is(.card,.zl-shop-category,.zl-shop-product,.zl-shop-category-panel,.zl-shop-filter-panel,.zonely-shop-comparison-shell,.zonely-shop-variant-heading,.zl-digital-hero,.zl-digital-main,.zl-digital-buy-card,.zl-digital-side-card,.velux-shop-masthead) {
+  background:var(--velux-surface, #191919) !important; color:var(--velux-text, #f5f5f5) !important;
+  box-shadow:0 12px 30px rgba(0,0,0,.12) !important;
+}
+html.velux-theme:is([data-theme="dark"],[data-bs-theme="dark"],.dark-theme) body .zl-shop-page-shell :is(.card-header,.overlay-wrapper,.zl-shop-variant-media,.zonely-shop-comparison-cell,.zonely-shop-quantity-card,.zl-catmenu__link,.velux-shop-metric) {
+  background:var(--velux-surface-soft, #222) !important; color:var(--velux-text, #f5f5f5) !important;
+  box-shadow:none !important;
+}
+html.velux-theme:is([data-theme="dark"],[data-bs-theme="dark"],.dark-theme) body .zl-shop-page-shell :is(.zl-shop-category,.zl-shop-product,.velux-shop-masthead)::before,
+html.velux-theme:is([data-theme="dark"],[data-bs-theme="dark"],.dark-theme) body .zl-shop-page-shell :is(.zl-shop-category,.zl-shop-product,.cat-img-wrap)::after {
+  background:none !important; box-shadow:none !important;
+}
+}
+
+@layer velux-ui {
+
+html.velux-theme body #zonely_content .zn-login-logs-page :is(
+    .zn-current-session-label, .zn-current-session-meta, .zn-current-session-meta span,
+    .zn-log-avatar-id, .zn-log-search, #sonlog_arama, .user-span,
+    .dataTables_info, .dataTables_paginate .paginate_button
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-login-logs-page :is(
+    .zn-current-session-title, .zn-session-logs-card .card-title,
+    .table thead th, .table tbody td, .zn-logout-btn
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body :is(
+    #zonely_content .zn-bootstrap-consultations,
+    #zonely_content .zn-forum-index,
+    #zonely_content .zn-forum-category,
+    #zonely_content .zn-profile-aside,
+    #zonely_content .zl-shop-v2,
+    #drawer_carts_view, .offcanvas, .modal, .swal2-container
+) :is(small, .small, .fs-7, .fs-8, .text-xs, .text-xxs, .form-text,
+      .form-label, .badge, .dropdown-item, .page-link) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body :is(
+    #zonely_content .zn-bootstrap-consultations,
+    #zonely_content .zn-forum-index,
+    #zonely_content .zn-forum-category,
+    #drawer_carts_view, .offcanvas, .modal
+) :is(.card-title, .menu-title, .list-group-item, .cart-item,
+      .zc-item, .form-control, .form-select, .btn, .table td, .table th) {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-sidebar .zn-sidebar-table :is(th, td, .zn-table-user, .zn-table-category, .zn-table-detail) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body #zonely_content .zn-bootstrap-consultations :is(
+    .zn-xf-node-copy small, .zn-xf-node-stats span, .zn-xf-latest-copy small,
+    .zn-xf-member-rank, .zn-xf-member-count, .zn-xf-recent-copy small,
+    .zn-xf-recent-metrics > span, .zn-xf-stats-grid span, .zn-xf-empty span,
+    .zn-thread-meta-item, .zn-thread-date, .zn-thread-profile-meta,
+    .zn-thread-signature, .zn-thread-author .full-role-prefix,
+    .zn-thread-author .py-1.row.p-6, .zn-xf-count
+) {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-bootstrap-consultations :is(
+    .zn-xf-node-copy strong, .zn-xf-latest-copy strong, .zn-xf-member-name,
+    .zn-xf-recent-copy strong, .zn-xf-empty strong, .zn-thread-message,
+    .zn-thread-content .zonelymit, #editConsultations
+) {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+}
+html.velux-theme body [data-zonely-consultation-drawer="1"] :is(
+    label, .form-label, .form-text, small, .small, .btn, .form-control
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body #zonely_content :is(
+    .zl-shop-speedometer__label, .zl-shop-goal-caption, .zl-shop-goal-values span,
+    .zl-digital-stat span, .zl-digital-performance-head span,
+    .zl-digital-rating-stars__meta span, .zl-digital-product-zoom__hint,
+    .zl-digital-about-slider__counter, .zl-digital-stat small
+) {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content :is(
+    .zl-shop-goal-values strong, .zl-catmenu__title,
+    .zl-shop-filter-category .form-check-label, .zl-shop-category .cat-title,
+    .zl-digital-side-title, .zl-digital-performance-head strong,
+    .zl-digital-rating-stars__meta strong, .zonely-shop-comparison-cell.is-heading,
+    .zonely-shop-variant-heading, .zonely-shop-feature-label
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body :is(
+    #zonely_content .zl-digital-page, #zonely_content .zl-shop-v2,
+    #drawer_carts_view
+) :is(.btn, .form-control, .form-select, .cart-item, .zc-item) {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body .zn-navbar :is(
+    .zn-search .form-control, .product-search-box input,
+    .product-search-item strong, .product-search-item small,
+    .product-search-item b, .product-search-head span, .product-search-empty
+) {
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body :is(
+    .community-ribbon-copy small, .community-user span, .community-total,
+    .announcement-pagination-count
+) {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body #zonely_content :is(
+    #zeCratesPage .ze-crate-artbox-name, #zeCratesPage .ze-crate-meta .badge,
+    #zeDailyChestsPage .zn-daily-card-text, #zeDailyChestsPage .zn-daily-meta .badge,
+    #zeEsportsPage .badge, #zmgPublicRoot .zmg-live-badge,
+    #zeMysteryBoxesPage .ze-mbox-cell-subtitle,
+    #zeScratchcardsPage .ze-scratch-info-label,
+    .zn-credit-store .zn-credit-bonus, .zn-credit-store .zn-credit-stock,
+    .zn-help-center .zn-help-topic-badge, .zn-help-center .zn-help-article-meta,
+    .zn-forks-page .zn-fork-download-count,
+    .zn-giveaway-page .zn-giveaway-stat-label, .zn-giveaway-page .zn-giveaway-badge,
+    .zn-seasons-page .zn-season-reward-rank,
+    .zn-team-page .zn-team-role, .zn-team-page .zn-team-stat-label,
+    .zn-status-page .zn-status-badge, .zn-status-page .zn-status-service-foot,
+    .zn-votes-page .zn-vote-stat-label, .zn-votes-page .zn-votes-login-alert,
+    .zn-zpay-page .zn-zpay-amount .label,
+    .zn-advertising-page .zn-adv-credit, .zn-advertising-page .adv-category-pill,
+    .afkbot-shell .afkbot-slot-count,
+    .zn-gold-page .zn-gold-tabbar .nav-link,
+    .zn-cosmetics-page .zn-cosmetic-card .badge-text,
+    .zn-myproducts-page .zn-product-license-date,
+    .zn-profile-view .zn-profile-info-row > span,
+    .gp-profile-meta-item span,
+    .zn-agreements-page .zn-agreement-updated
+) {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body #zonely_content :is(
+    #zeCratesPage .ze-crate-reel-item .fw-semibold,
+    #zeDailyChestsPage .zn-daily-history-title,
+    #zmgPublicRoot .zmg-game-description, #zmgPublicRoot .zmg-play-count,
+    #zeMysteryBoxesPage .ze-mbox-cell-title, #zeMysteryBoxesPage .mbox-detail-row,
+    #zeScratchcardsPage .ze-scratch-info-value, #zeScratchcardsPage .ze-scratch-overview-rule,
+    .creator-feed .cf-filter-btn, .creator-feed .cf-like-mini,
+    .zn-credit-store .zn-credit-old-price,
+    .zn-help-center .zn-help-category-desc, .zn-help-center .zn-help-article-desc,
+    .zn-forks-page .zn-fork-description,
+    .zn-giveaway-page .zn-giveaway-card-desc, .zn-giveaway-page .zn-giveaway-countdown,
+    .zn-seasons-page .zn-season-reward-desc,
+    .zn-team-page .zn-team-stat-value,
+    .zn-status-page .zn-status-summary-text p,
+    .zn-suggestions-list .zn-suggestion-id,
+    .zn-profile-view .zn-profile-info-row > strong,
+    .zn-votes-page .zn-vote-top-name, .zn-votes-page .zn-vote-reward-name,
+    .zn-advertising-page .zn-adv-login-alert,
+    .zn-appeals-page .zn-appeal-open,
+    .zn-myproducts-page .zn-product-license-description
+) {
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+}
+
+html.velux-theme body #zonely_content :is(
+    .zn-suggestions-list #sononeriler_arama,
+    .zn-license-page .zn-license-search .form-control,
+    .zn-seasons-page .zn-season-search,
+    .zn-credit-send-page .input-group-text,
+    .zn-socials-page .fr-element, .zn-socials-page .fr-placeholder
+) {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body #zonely_content :is(
+    .zn-credit-send-page, .zn-credit-load-page, .zn-advertising-page,
+    .zn-afkbot-page, .afkbot-disabled-page, .zn-appeals-page,
+    .zn-gold-page, .zn-myproducts-page, .zn-cosmetics-page,
+    .zn-password-page, .zn-redemptions-page, .zn-socials-page,
+    .zn-profile-settings-page, .zn-mail-required-page, .zn-login-logs-page,
+    .gp-container
+) {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+}
+html.velux-theme body #zonely_content :is(
+    .zn-credit-send-page, .zn-credit-load-page, .zn-advertising-page,
+    .zn-afkbot-page, .zn-appeals-page, .zn-gold-page,
+    .zn-myproducts-page, .zn-cosmetics-page, .zn-password-page,
+    .zn-redemptions-page, .zn-socials-page, .zn-profile-settings-page,
+    .zn-mail-required-page
+) :is(.form-label, .col-form-label, .form-check-label, label:not(.btn), .input-group-text) {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content :is(
+    .zn-credit-send-page, .zn-credit-load-page, .zn-advertising-page,
+    .zn-afkbot-page, .zn-appeals-page, .zn-gold-page,
+    .zn-myproducts-page, .zn-cosmetics-page, .zn-password-page,
+    .zn-redemptions-page, .zn-socials-page, .zn-profile-settings-page,
+    .zn-mail-required-page
+) :is(input.form-control:not([type="hidden"]), textarea.form-control, select.form-select,
+       input.form-select, .form-control:not(input):not(textarea), .form-select:not(select):not(input)) {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content :is(
+    .zn-credit-send-page, .zn-credit-load-page, .zn-advertising-page,
+    .zn-afkbot-page, .zn-appeals-page, .zn-gold-page,
+    .zn-myproducts-page, .zn-cosmetics-page, .zn-password-page,
+    .zn-redemptions-page, .zn-socials-page, .zn-profile-settings-page,
+    .zn-mail-required-page
+) .btn:not(.btn-icon):not(.btn-close) {
+    font-size: 15px !important;
+    line-height: 1.4 !important;
+}
+html.velux-theme body #zonely_content :is(
+    .zn-credit-send-page, .zn-credit-load-page, .zn-advertising-page,
+    .zn-afkbot-page, .zn-appeals-page, .zn-gold-page,
+    .zn-myproducts-page, .zn-cosmetics-page, .zn-password-page,
+    .zn-redemptions-page, .zn-socials-page, .zn-profile-settings-page,
+    .zn-mail-required-page, .zn-login-logs-page, .gp-container
+) :is(.small, small, .text-xs, .text-xxs, .form-text, .badge, .text-muted,
+       .dataTables_info, .dataTables_paginate .paginate_button) {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content :is(
+    .zn-credit-send-page, .zn-credit-load-page, .zn-advertising-page,
+    .zn-afkbot-page, .zn-appeals-page, .zn-gold-page,
+    .zn-myproducts-page, .zn-cosmetics-page, .zn-password-page,
+    .zn-redemptions-page, .zn-socials-page, .zn-profile-settings-page,
+    .zn-mail-required-page
+) :is(.card-title, .zn-credit-card > .card-header .card-title) {
+    font-size: 18px !important;
+    line-height: 1.4 !important;
+}
+html.velux-theme body #zonely_content :is(
+    .zn-credit-load-page, .zn-afkbot-page, .zn-gold-page,
+    .zn-advertising-page, .zn-appeals-page
+) .select2-container .select2-selection__rendered {
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+}
+html.velux-theme body #zonely_content .zn-credit-load-page :is(
+    .zl-credit-preset, .zl-credit-live-summary span, .zl-credit-live-summary strong,
+    .zl-direct-kicker, .zl-direct-meta, .zl-direct-balance,
+    .zl-direct-hero-name, .zl-direct-hero-price, .zl-invoice-column-head,
+    #shopinextCustomerFields .fw-bolder
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-advertising-page :is(
+    .adv-buy-package, .adv-edit-campaign, .adv-stat-line,
+    .zn-adv-campaign-title, .table .fw-bolder,
+    .modal .nav-tabs .nav-link
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-afkbot-page :is(
+    .afkbot-item .fw-bolder, [data-afk-empty], .afkbot-detail-nav .nav-link,
+    .afkbot-terminal, .afkbot-console-commands
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-appeals-page :is(
+    .alert-danger .fw-semibold, .zn-appeal-form-card > .card-body > .text-muted
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-gold-page :is(
+    .zn-gold-hero .fw-bold.fs-5, .zn-gold-hero .fw-bold.fs-5 p,
+    .timeline-label .ribbon-label, .timeline-label .text-uppercase,
+    .zn-gold-tabbar .nav-link, #ilerleme1 .alert.bg-info span,
+    .zl-shop-product-card .zl-shop-card-content > .fs-6
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-gold-page :is(
+    #ilerleme1 .alert.bg-info h4, .zl-shop-product-card .zl-shop-card-content > a
+) {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-cosmetics-page :is(
+    .zn-cosmetic-card .gameSelect, .zn-cosmetic-card .cosmeticSelect, .alert
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-myproducts-page :is(
+    .zn-product-license-description > .fs-6, #sonyorumlar_arama,
+    #sonyorumlar > :not(caption) > * > *
+) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-socials-page :is(
+    .fr-element, .fr-placeholder
+) {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+}
+html.velux-theme body #zonely_content .zn-socials-page .fr-counter,
+html.velux-theme body #zonely_content .zn-mail-required-note {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+}
+
+html.velux-theme body #zonely_content :is(
+    .zn-advertising-page, .zn-redemptions-page, .zn-myproducts-page
+) :is(.table th, .table td, .dataTables_info, .dataTables_paginate .paginate_button) {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-credit-send-page :is(
+    .form-control, .form-select, .input-group-text, #profileCreditsSubmit,
+    .select2-container .select2-selection--single,
+    .select2-container .select2-selection__rendered
+) {
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+}
+
+html.velux-theme body .select2-container--open :is(
+    .select2-results__option, .select2-results__option .badge,
+    .select2-search--dropdown .select2-search__field
+) {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+html.velux-theme body #zonely_content .zn-profile-settings-page .image-input .btn-icon i {
+    font-size: 14px !important;
+}
+@media (max-width: 575.98px) {
+    html.velux-theme body .header-status .status-title {
+        font-size: 12px !important;
+        line-height: 1.3 !important;
+    }
+    html.velux-theme body .header-status .status-label,
+    html.velux-theme body .header-status .status-sub {
+        font-size: 12px !important;
+        line-height: 1.35 !important;
+    }
+}
+html.velux-theme body .zn-navbar .nav-icon[data-tooltip]::after {
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+}
+@media (max-width: 575.98px) {
+    html.velux-theme body .zn-header .header-status .status-title {
+        font-size: 13px !important;
+        line-height: 1.35 !important;
+    }
+}
+html.velux-theme body #zonely_content .zl-shop-v2 .zl-catmenu__title {
+    line-height: 1.4 !important;
+}
+
+}
+
+@layer velux-ui {
+html.velux-theme body .zl-shop-page-shell .zl-shop-category { box-shadow:none !important; }
+html.velux-theme:is([data-theme="dark"],[data-bs-theme="dark"],.dark-theme) body .zl-shop-page-shell :is(.zl-shop-price,.zl-shop-price__values,.zl-shop-product__price,.zonely-shop-card-action,.zonely-shop-quantity-card button) {
+  background:var(--velux-surface-soft, #222) !important;
+  color:var(--velux-text, #f5f5f5) !important;
+  box-shadow:none !important;
+}
+html.velux-theme:is([data-theme="dark"],[data-bs-theme="dark"],.dark-theme) body .zl-shop-page-shell :is(.zonely-shop-card-action,.zonely-shop-quantity-card button):hover {
+  background:color-mix(in srgb,var(--velux-text) 12%,var(--velux-surface-soft)) !important;
+}
+}
+
+html.velux-theme body #zonely-hero-header .velux-status-mark {
+    display: block !important;
+    width: 28px !important;
+    height: 28px !important;
+    flex: 0 0 28px !important;
+    color: currentColor !important;
+}
+html.velux-theme body #zonely-hero-header .velux-status-mark-discord {
+    width: 29px !important;
+    height: 29px !important;
+}
+
+@media (max-width: 680px) {
+    html.velux-theme body .velux-header .hero-nav .nav-right > .profile-action[data-auth-state="pending"],
+    html.velux-theme body .velux-header .hero-nav .nav-right > .profile-action[data-auth-state="guest"],
+    html.velux-theme body .velux-header .hero-nav .nav-right > .profile-action[data-auth-state="empty"] {
+        display: none !important;
+        width: 0 !important;
+        min-width: 0 !important;
+        height: 0 !important;
+        min-height: 0 !important;
+        flex: 0 0 0 !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+        pointer-events: none !important;
+    }
+    html.velux-theme body .velux-header .hero-nav .nav-right > .profile-action[data-auth-state="pending"] > .nav-popover,
+    html.velux-theme body .velux-header .hero-nav .nav-right > .profile-action[data-auth-state="guest"] > .nav-popover,
+    html.velux-theme body .velux-header .hero-nav .nav-right > .profile-action[data-auth-state="empty"] > .nav-popover {
+        display: none !important;
+    }
+}
+
+html.velux-theme body .swal2-popup.zn-copy-ip-swal {
+    width: min(420px, calc(100vw - 32px)) !important;
+    padding: 24px 22px 22px !important;
+    border: 1px solid var(--velux-line) !important;
+    border-radius: 20px !important;
+    background: var(--velux-surface) !important;
+    color: var(--velux-text) !important;
+    box-shadow: 0 24px 70px rgba(10, 14, 35, .20) !important;
+    font-family: "Plus Jakarta Sans", "Sora", sans-serif !important;
+}
+html.velux-theme body .swal2-popup.zn-copy-ip-swal .swal2-title {
+    padding: 8px 0 0 !important;
+    color: var(--velux-text) !important;
+    font-family: "Sora", "Plus Jakarta Sans", sans-serif !important;
+    font-size: 20px !important;
+    line-height: 1.25 !important;
+    font-weight: 800 !important;
+    letter-spacing: -.025em !important;
+}
+html.velux-theme body .swal2-popup.zn-copy-ip-swal .swal2-html-container {
+    margin-top: 8px !important;
+    color: var(--velux-muted) !important;
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+    font-weight: 700 !important;
+}
+html.velux-theme body .swal2-popup.zn-copy-ip-swal .swal2-success-circular-line-left,
+html.velux-theme body .swal2-popup.zn-copy-ip-swal .swal2-success-circular-line-right,
+html.velux-theme body .swal2-popup.zn-copy-ip-swal .swal2-success-fix {
+    background: transparent !important;
+}
+
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .update-meta a.velux-read-more-btn,
+html.velux-theme.velux-route-home body #zonely_content.velux-home[data-zonely-home-main] .update-meta a.velux-read-more-btn {
+    min-height: 38px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+    padding: 9px 14px !important;
+    border: 1px solid color-mix(in srgb, var(--velux-accent) 35%, transparent) !important;
+    border-radius: 10px !important;
+    background: var(--velux-accent) !important;
+    color: #fff !important;
+    box-shadow: 0 8px 18px color-mix(in srgb, var(--velux-accent) 18%, transparent) !important;
+    font-size: 12px !important;
+    line-height: 1 !important;
+    font-weight: 800 !important;
+    text-decoration: none !important;
+}
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .update-meta a.velux-read-more-btn:hover,
+html.velux-theme.velux-route-home body #zonely_content.velux-home[data-zonely-home-main] .update-meta a.velux-read-more-btn:hover {
+    background: color-mix(in srgb, var(--velux-accent) 86%, #000 14%) !important;
+    color: #fff !important;
+    transform: translateY(-1px) !important;
+}
+
+html.velux-theme body img.zonely-stable-image-fallback {
+    max-width: 100% !important;
+    object-fit: cover !important;
+}
+html.velux-theme body .zonely-img-fallback {
+    display: none !important;
+}
+
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .zn-sidebar-table .zn-table-detail {
+    display: -webkit-box !important;
+    white-space: normal !important;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .rank-card .card-body,
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .zn-sidebar-table-wrap {
+    height: auto !important;
+    min-height: 240px !important;
+}
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .zn-sidebar-table,
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .zn-sidebar-table tbody {
+    height: auto !important;
+    min-height: 238px !important;
+}
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .zn-sidebar-table tbody tr {
+    min-height: 216px !important;
+}
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .zn-sidebar-table :is(.zn-col-detail, .zn-col-value) {
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+html.velux-theme.velux-route-home body #zonely_content .velux-home[data-zonely-home-main] .rank-card {
+    height: auto !important;
+    min-height: 289px !important;
+}
+
+html.velux-theme.velux-route-home body #zonely-hero-header {
+    --velux-play-half-width: 240px;
+    --velux-play-height: 72px;
+}
+@layer velux-ui {
+html.velux-theme body:not(.modal-open):not(.swal2-shown):not(.offcanvas-open):has(.velux-shop-2026) {
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 {
+    --velux-store-accent: var(--zonely-system-color, var(--primary-400, var(--velux-accent)));
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category > .cat-title,
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category:hover > .cat-title {
+    background: var(--velux-store-accent) !important;
+    color: #fff !important;
+    pointer-events: auto !important;
+    box-shadow: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .cat-title::after {
+    background: var(--velux-surface) !important;
+    color: var(--velux-store-accent) !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 :is(.velux-shop-product-grid,.velux-shop-server-grid) {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr)) !important;
+    align-items: stretch !important;
+    gap: 20px !important;
+    width: 100% !important;
+    margin: 0 !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 :is(.velux-shop-product-grid,.velux-shop-server-grid) > .product-container {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zl-shop-product {
+    height: 100% !important;
+    min-height: 0 !important;
+    padding: 16px !important;
+    border-radius: 20px !important;
+    overflow: hidden !important;
+    background: var(--velux-surface) !important;
+    transform: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zl-shop-product__body {
+    flex: 1 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 12px !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .overlay {
+    height: 176px !important;
+    min-height: 176px !important;
+    aspect-ratio: auto !important;
+    margin: 0 !important;
+    border-radius: 14px !important;
+    background: var(--velux-surface-soft) !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .overlay-wrapper {
+    height: 100% !important;
+    padding: 12px !important;
+    background: transparent !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .overlay-wrapper > img:not(.zl-shop-media-backdrop):not(.auto-blur-glow) {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-height: 152px !important;
+    padding: 0 !important;
+    object-fit: contain !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container :is(.auto-blur-glow,.zl-shop-media-backdrop,.overlay-layer) {
+    display: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container :is(.zl-shop-price,.zl-shop-price__values) {
+    position: static !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    color: var(--velux-text) !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zl-shop-price__current {
+    font-size: 20px !important;
+    line-height: 1.3 !important;
+    color: var(--velux-text) !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .text-center.mt-5.mb-5 {
+    flex: 1 !important;
+    gap: 12px !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    text-align: left !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zl-shop-card-title {
+    min-height: 0 !important;
+    color: var(--velux-text) !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container :is(.text-center > span:empty,.zl-shop-product__meta:has(> div:empty)) {
+    display: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zonely-shop-purchase-block {
+    margin-top: auto !important;
+    padding-top: 4px !important;
+    gap: 10px !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zonely-shop-quantity-card .input-group {
+    grid-template-columns: 42px minmax(0,1fr) 42px !important;
+    min-height: 42px !important;
+    border-radius: 10px !important;
+    background: var(--velux-surface-soft) !important;
+    box-shadow: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zonely-shop-quantity-card :is(.btn,.form-control) {
+    height: 42px !important;
+    min-height: 42px !important;
+    line-height: 42px !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: var(--velux-text) !important;
+    -webkit-text-fill-color: var(--velux-text) !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zonely-shop-card-actions {
+    grid-template-columns: 1.15fr 1fr !important;
+    gap: 8px !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zonely-shop-card-action {
+    min-height: 42px !important;
+    border-radius: 10px !important;
+    padding: 8px !important;
+    font-size: 13px !important;
+    background: var(--velux-surface-soft) !important;
+    color: var(--velux-text) !important;
+    box-shadow: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .product-container .zonely-shop-card-action-cart {
+    background: var(--velux-store-accent) !important;
+    color: #fff !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category-panel .card-header {
+    min-height: 56px !important;
+    padding: 16px !important;
+    font-size: 17px !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category-panel .card-header::before {
+    width: 4px !important;
+    height: 22px !important;
+    background: var(--velux-store-accent) !important;
+    box-shadow: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-catmenu__link {
+    min-height: 46px !important;
+    padding: 8px !important;
+    gap: 8px !important;
+    border-radius: 10px !important;
+    transform: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-catmenu__link.is-active {
+    background: color-mix(in srgb, var(--velux-store-accent) 15%, var(--velux-surface)) !important;
+    color: var(--velux-text) !important;
+    box-shadow: none !important;
+}
+html.velux-theme body #zonely_content .velux-shop-2026 .zl-catmenu__icon {
+    width: 28px !important;
+    height: 28px !important;
+    color: var(--velux-store-accent) !important;
+}
+@media(min-width:1200px) {
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-v2:has(> .zl-shop-listing-sidebar) {
+        display: grid !important;
+        grid-template-columns: 240px minmax(0,1fr) !important;
+        align-items: stretch !important;
+        gap: 24px !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-v2:has(> .zl-shop-listing-sidebar) > :is(.zl-shop-listing-sidebar,.col-xl-9) {
+        width: 100% !important;
+        max-width: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        min-width: 0 !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-listing-sidebar {
+        position: sticky !important;
+        top: 84px !important;
+        align-self: start !important;
+        height: fit-content !important;
+        z-index: 15 !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category-panel {
+        position: static !important;
+        top: auto !important;
+        margin-bottom: 0 !important;
+        max-height: calc(100dvh - 104px) !important;
+        overflow: auto !important;
+        overscroll-behavior: contain !important;
+    }
+}
+@media(max-width:575.98px) {
+    html.velux-theme body #zonely_content .velux-shop-2026 :is(.velux-shop-product-grid,.velux-shop-server-grid) {
+        grid-template-columns: minmax(0,1fr) !important;
+        gap: 16px !important;
+    }
+}
+@media(max-width:1199.98px) {
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-listing-sidebar {
+        position: sticky !important;
+        top: 84px !important;
+        align-self: flex-start !important;
+        z-index: 15 !important;
+        width: 100% !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category-panel {
+        position: static !important;
+        margin-bottom: 0 !important;
+        border-radius: 14px !important;
+        overflow: hidden !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category-panel .card-header {
+        min-height: 40px !important;
+        padding: 8px 12px !important;
+        font-size: 14px !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-shop-category-panel .card-body {
+        padding: 8px !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-catmenu {
+        flex-direction: row !important;
+        overflow-x: auto !important;
+        gap: 8px !important;
+    }
+    html.velux-theme body #zonely_content .velux-shop-2026 .zl-catmenu__item {
+        flex: 0 0 auto !important;
+    }
+}
+}
+
+html.velux-theme.lenis,
+html.velux-theme.lenis body { height: auto; }
+html.velux-theme.lenis.lenis-smooth { scroll-behavior: auto !important; }
+html.velux-theme.velux-route-home body #zonely-hero-header .velux-header-stage {
+    clip-path: polygon(0 0,
+        calc(50% - var(--velux-play-half-width)) 0,
+        calc(50% - var(--velux-play-half-width) * .86) var(--velux-play-height),
+        calc(50% + var(--velux-play-half-width) * .86) var(--velux-play-height),
+        calc(50% + var(--velux-play-half-width)) 0,
+        100% 0, 100% 100%, 0 100%);
+}
+html.velux-theme.velux-route-home body #zonely-hero-header .velux-header-play {
+    background: transparent !important;
+}
+@media (max-width: 820px) {
+    html.velux-theme.velux-route-home body #zonely-hero-header {
+        --velux-play-half-width: min(130px, 37vw);
+        --velux-play-height: 50px;
+    }
+    html.velux-theme.velux-route-home body #zonely-hero-header .velux-header-play {
+        top: 106px !important;
+    }
+}
+
+/* Inner-page compact appearance is independent of actual scroll/sticky state.
+   Keep the reference blue/navbar/logo layout in normal document flow. */
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .hero-nav {
+    position: relative !important;
+    top: 0 !important;
+    right: 0 !important;
+    left: 0 !important;
+    z-index: 10020 !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: var(--velux-inner-nav-height, 70px) !important;
+    min-height: var(--velux-inner-nav-height, 70px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 1px solid rgba(255,255,255,.13) !important;
+    border-top: 0 !important;
+    border-radius: 0 0 30px 30px !important;
+    background: linear-gradient(110deg, var(--velux-hero-deep) 0%, var(--velux-hero) 48%, var(--velux-hero-deep) 100%) !important;
+    box-shadow: 0 10px 24px color-mix(in srgb, var(--velux-hero-deep) 18%, transparent), inset 0 -1px 0 rgba(255,255,255,.045) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    overflow: visible !important;
+    transform: none !important;
+}
+
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .scroll-brand {
+    position: absolute !important;
+    top: 6px !important;
+    left: 20px !important;
+    z-index: 160 !important;
+    width: 104px !important;
+    min-width: 104px !important;
+    height: 104px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+}
+
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .scroll-brand img {
+    width: 100px !important;
+    height: 100px !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    filter: none !important;
+}
+
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .scroll-brand-glow,
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .scroll-quick-actions {
+    display: none !important;
+}
+
+@media (min-width: 901px) {
+    html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .hero-nav .nav-left {
+        position: absolute !important;
+        top: 50% !important;
+        left: 130px !important;
+        z-index: 150 !important;
+        width: auto !important;
+        max-width: calc(100% - 330px) !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        transform: translateY(-50%) !important;
+    }
+
+    html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .hero-nav .nav-right {
+        position: absolute !important;
+        top: 50% !important;
+        right: 22px !important;
+        z-index: 150 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        gap: 5px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        transform: translateY(-50%) !important;
+    }
+}
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header { --velux-inner-nav-height: 70px; }
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header #zonely_header.hero-nav { box-sizing: border-box !important; top: 0 !important; }
+html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .velux-header-play { top: var(--velux-inner-nav-height, 70px) !important; }
+@media (max-width: 900px) {
+    html.velux-theme.velux-route-inner body:not(.ghost-scroll-header) #zonely-hero-header.velux-header .hero-nav .nav-right { right: 56px !important; }
+}

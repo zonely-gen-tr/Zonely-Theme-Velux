@@ -1,0 +1,26 @@
+{
+  "id": "Velux",
+  "name": "Velux",
+  "version": "5.1.0",
+  "author": "Zonely",
+  "description": "Put your server identity front and center with a gold masthead, prominent lettering and a compact story list.",
+  "public": true,
+  "supports": {
+    "light": true,
+    "dark": true
+  },
+  "previewLight": "/Files/Assets/img/themesimgs/veluxlight.png",
+  "previewDark": "/Files/Assets/img/themesimgs/veluxdark.png",
+  "category": "game",
+  "extends": "Default",
+  "base": false,
+  "role": "theme",
+  "storageMode": "standalone",
+  "assetMode": "php-static",
+  "interiorFramework": "bootstrap",
+  "previewAccent": "#166489",
+  "localizedDescriptions": {
+    "tr_TR": "Ağır ve bir o kadar kudretli.",
+    "en_US": "Put your server identity front and center with a gold masthead, prominent lettering and a compact story list."
+  }
+}
