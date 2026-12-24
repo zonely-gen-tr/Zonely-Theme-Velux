@@ -2,11 +2,15 @@
 
 Put your server identity front and center with a gold masthead, prominent lettering and a compact story list.
 
-[Download Velux 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Velux/releases/download/v5.1.0/Zonely-Velux-5.1.0-5a466e006c7ed73e.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Velux/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Velux 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Velux/releases/download/v5.1.1/Zonely-Velux-5.1.1-dc38bccf01115a89.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Velux/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Velux in light mode](preview/light.webp) | ![Velux in dark mode](preview/dark.webp) |
+| ![Velux in light mode](showcase/Velux-light.webp) | ![Velux in dark mode](showcase/Velux-dark.webp) |
+
+[Open the full light preview](showcase/Velux-light.webp) · [Open the full dark preview](showcase/Velux-dark.webp)
 
 ## Use Velux
 

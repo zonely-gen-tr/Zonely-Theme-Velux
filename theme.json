@@ -1,7 +1,7 @@
 {
   "id": "Velux",
   "name": "Velux",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Put your server identity front and center with a gold masthead, prominent lettering and a compact story list.",
   "public": true,
@@ -9,8 +9,8 @@
     "light": true,
     "dark": true
   },
-  "previewLight": "/Files/Assets/img/themesimgs/veluxlight.png",
-  "previewDark": "/Files/Assets/img/themesimgs/veluxdark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "category": "game",
   "extends": "Default",
   "base": false,
